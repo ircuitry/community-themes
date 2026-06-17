@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Sage Garden",
+  "description": "Silvery herbs and terracotta pots in the kitchen window.",
+  "author": "ircuitry",
+  "category": "Nature",
+  "tags": [
+    "sage",
+    "green",
+    "muted"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#EEF1E8",
+    "backdrop": "#E7EEE5",
+    "panel": "#F8FAF2",
+    "panelHi": "#FCFDF9",
+    "panelLo": "#E9EBE3",
+    "hairline": "#E3E6DD",
+    "edge": "#C4C8BE",
+    "gridMinor": "#DEE5DB",
+    "gridMajor": "#D4DBD2",
+    "gridAxis": "#CBD2C8",
+    "cyan": "#5EBAB0",
+    "cyanBright": "#86CBC4",
+    "cyanDim": "#499189",
+    "cyanDeep": "#D6ECE3",
+    "amber": "#DEB070",
+    "amberBright": "#E6C494",
+    "amberDim": "#AD8957",
+    "magenta": "#D69496",
+    "violet": "#A89ECE",
+    "lime": "#8CBC68",
+    "berry": "#BC92C2",
+    "sky": "#7AAAC8",
+    "teal": "#4EB8A2",
+    "blueberry": "#8090C4",
+    "ok": "#84BA5C",
+    "warn": "#DEB468",
+    "alert": "#DC8878",
+    "idle": "#AAAEA5",
+    "text": "#4A5246",
+    "textDim": "#858B80",
+    "textFaint": "#ABB0A6",
+    "textInk": "#F7FCFB"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

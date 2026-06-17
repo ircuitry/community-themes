@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Lavender Field",
+  "description": "Rows of purple blooms swaying under a soft sky.",
+  "author": "ircuitry",
+  "category": "Nature",
+  "tags": [
+    "lavender",
+    "purple",
+    "calm"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#F1EEF8",
+    "backdrop": "#EAECF6",
+    "panel": "#FAF8FE",
+    "panelHi": "#FDFCFF",
+    "panelLo": "#EBE9EF",
+    "hairline": "#E5E3EB",
+    "edge": "#C6C3CF",
+    "gridMinor": "#E1E2ED",
+    "gridMajor": "#D7D8E4",
+    "gridAxis": "#CECEDB",
+    "cyan": "#68BECE",
+    "cyanBright": "#8ECEDA",
+    "cyanDim": "#5194A1",
+    "cyanDeep": "#DAEBF3",
+    "amber": "#E8B466",
+    "amberBright": "#EEC78C",
+    "amberDim": "#B58C50",
+    "magenta": "#E490B0",
+    "violet": "#9E8EDE",
+    "lime": "#92C268",
+    "berry": "#BE8ED8",
+    "sky": "#7C9EDE",
+    "teal": "#54BEB2",
+    "blueberry": "#7E84D8",
+    "ok": "#86C25C",
+    "warn": "#E8BA60",
+    "alert": "#E8829A",
+    "idle": "#ACA8B7",
+    "text": "#4C4660",
+    "textDim": "#878396",
+    "textFaint": "#ADAAB8",
+    "textInk": "#F7FCFD"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 0.95,
+    "glass": true
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

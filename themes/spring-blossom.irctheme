@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Spring Blossom",
+  "description": "Soft petals and fresh green, like a first warm day in the orchard.",
+  "author": "ircuitry",
+  "category": "Seasonal",
+  "tags": [
+    "spring",
+    "pastel",
+    "pink"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#FBEFF2",
+    "backdrop": "#F4EDF0",
+    "panel": "#FFF7F9",
+    "panelHi": "#FFFBFC",
+    "panelLo": "#F0E8EA",
+    "hairline": "#EBE1E5",
+    "edge": "#CEC1C6",
+    "gridMinor": "#EBE3E6",
+    "gridMajor": "#E2D8DD",
+    "gridAxis": "#D8CED3",
+    "cyan": "#6FC6CE",
+    "cyanBright": "#93D4DA",
+    "cyanDim": "#579AA1",
+    "cyanDeep": "#DFECF0",
+    "amber": "#F4B061",
+    "amberBright": "#F7C488",
+    "amberDim": "#BE894C",
+    "magenta": "#F08CA6",
+    "violet": "#B79BE0",
+    "lime": "#9CCF66",
+    "berry": "#D293D8",
+    "sky": "#7FB6E2",
+    "teal": "#52C4AE",
+    "blueberry": "#8190D6",
+    "ok": "#86C95E",
+    "warn": "#F2B84E",
+    "alert": "#EE7E74",
+    "idle": "#B5A6AD",
+    "text": "#5A4250",
+    "textDim": "#928089",
+    "textFaint": "#B6A7AF",
+    "textInk": "#F8FCFD"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

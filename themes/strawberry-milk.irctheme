@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Strawberry Milk",
+  "description": "Sweet pink cream swirled into cool milk.",
+  "author": "ircuitry",
+  "category": "Cozy",
+  "tags": [
+    "pink",
+    "sweet",
+    "pastel"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#FCEEF1",
+    "backdrop": "#F5ECEF",
+    "panel": "#FFF8FA",
+    "panelHi": "#FFFCFD",
+    "panelLo": "#F0E9EB",
+    "hairline": "#EDE2E6",
+    "edge": "#D2C2C7",
+    "gridMinor": "#EDE2E5",
+    "gridMajor": "#E4D8DC",
+    "gridAxis": "#DCCED2",
+    "cyan": "#74C8CE",
+    "cyanBright": "#97D6DA",
+    "cyanDim": "#5A9CA1",
+    "cyanDeep": "#E0EDF0",
+    "amber": "#F6B872",
+    "amberBright": "#F8CA95",
+    "amberDim": "#C09059",
+    "magenta": "#F18AA4",
+    "violet": "#C29CE0",
+    "lime": "#9FCE76",
+    "berry": "#DE92C8",
+    "sky": "#86B8E0",
+    "teal": "#5CC6B2",
+    "blueberry": "#8E92D8",
+    "ok": "#8AC966",
+    "warn": "#F4BC60",
+    "alert": "#EE8088",
+    "idle": "#BCA7AE",
+    "text": "#6A4450",
+    "textDim": "#9D818A",
+    "textFaint": "#BDA9AF",
+    "textInk": "#F8FCFD"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

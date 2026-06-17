@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Forest Glade",
+  "description": "Dappled light through ferns in a hidden clearing.",
+  "author": "ircuitry",
+  "category": "Nature",
+  "tags": [
+    "green",
+    "forest",
+    "calm"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#E9F0DE",
+    "backdrop": "#E2EDDB",
+    "panel": "#F5FAEC",
+    "panelHi": "#FAFDF6",
+    "panelLo": "#E6EBDE",
+    "hairline": "#DFE5D6",
+    "edge": "#BEC6B6",
+    "gridMinor": "#D8E3D1",
+    "gridMajor": "#CEDAC7",
+    "gridAxis": "#C4D0BE",
+    "cyan": "#56BCA8",
+    "cyanBright": "#80CDBE",
+    "cyanDim": "#439383",
+    "cyanDeep": "#D2ECDD",
+    "amber": "#E2B062",
+    "amberBright": "#E9C489",
+    "amberDim": "#B0894C",
+    "magenta": "#DC8E8A",
+    "violet": "#A89ED4",
+    "lime": "#7EBE4E",
+    "berry": "#BC8EC8",
+    "sky": "#72AECC",
+    "teal": "#46B894",
+    "blueberry": "#7A8CC8",
+    "ok": "#7CBC48",
+    "warn": "#E4B65C",
+    "alert": "#E07E6C",
+    "idle": "#A3AD9B",
+    "text": "#3E4E38",
+    "textDim": "#7C8875",
+    "textFaint": "#A4AE9D",
+    "textInk": "#F7FCFB"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

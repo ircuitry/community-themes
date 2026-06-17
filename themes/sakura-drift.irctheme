@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Sakura Drift",
+  "description": "Cherry petals falling on a calm spring breeze.",
+  "author": "ircuitry",
+  "category": "Nature",
+  "tags": [
+    "sakura",
+    "pink",
+    "soft"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#FBEFF4",
+    "backdrop": "#F4EDF2",
+    "panel": "#FFF8FB",
+    "panelHi": "#FFFCFD",
+    "panelLo": "#F0E9EC",
+    "hairline": "#ECE3E7",
+    "edge": "#CFC3C9",
+    "gridMinor": "#EBE3E9",
+    "gridMajor": "#E2D9DF",
+    "gridAxis": "#D9CFD6",
+    "cyan": "#70C6CC",
+    "cyanBright": "#94D4D9",
+    "cyanDim": "#579A9F",
+    "cyanDeep": "#E0EDF1",
+    "amber": "#F2B470",
+    "amberBright": "#F5C794",
+    "amberDim": "#BD8C57",
+    "magenta": "#F08CB2",
+    "violet": "#C29AE0",
+    "lime": "#9ACC72",
+    "berry": "#DC92CC",
+    "sky": "#84B6E0",
+    "teal": "#5AC4B6",
+    "blueberry": "#8C90D6",
+    "ok": "#88C862",
+    "warn": "#F2BA62",
+    "alert": "#EE849A",
+    "idle": "#B7A8B0",
+    "text": "#5E4654",
+    "textDim": "#95838D",
+    "textFaint": "#B8AAB2",
+    "textInk": "#F8FCFC"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

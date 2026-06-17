@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Coral Reef",
+  "description": "Warm shallows where coral and clownfish drift.",
+  "author": "ircuitry",
+  "category": "Nature",
+  "tags": [
+    "coral",
+    "teal",
+    "ocean"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#EAF4F2",
+    "backdrop": "#E2F2F0",
+    "panel": "#F6FCFA",
+    "panelHi": "#FBFEFD",
+    "panelLo": "#E7EDEB",
+    "hairline": "#E0E8E6",
+    "edge": "#BFC9C8",
+    "gridMinor": "#D8E8E7",
+    "gridMajor": "#CEDFDD",
+    "gridAxis": "#C4D5D4",
+    "cyan": "#48C2C8",
+    "cyanBright": "#76D1D6",
+    "cyanDim": "#38979C",
+    "cyanDeep": "#D0EFEF",
+    "amber": "#F2A85E",
+    "amberBright": "#F5BE86",
+    "amberDim": "#BD8349",
+    "magenta": "#F2849A",
+    "violet": "#AE9EDC",
+    "lime": "#86C86E",
+    "berry": "#D08CCC",
+    "sky": "#70B8DE",
+    "teal": "#3EC4B6",
+    "blueberry": "#7A92D8",
+    "ok": "#80C660",
+    "warn": "#F2B45A",
+    "alert": "#F07E80",
+    "idle": "#A3B0AE",
+    "text": "#3E5252",
+    "textDim": "#7D8C8B",
+    "textFaint": "#A5B1B0",
+    "textInk": "#F6FCFC"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

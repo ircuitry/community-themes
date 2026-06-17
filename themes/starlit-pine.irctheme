@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Starlit Pine",
+  "description": "A still forest under a sky full of quiet stars.",
+  "author": "ircuitry",
+  "category": "Dark",
+  "tags": [
+    "dark",
+    "green",
+    "forest"
+  ],
+  "dark": true,
+  "colors": {
+    "void": "#16221C",
+    "backdrop": "#1A2A24",
+    "panel": "#1F2F27",
+    "panelHi": "#35443D",
+    "panelLo": "#1A2721",
+    "hairline": "#36453D",
+    "edge": "#58675E",
+    "gridMinor": "#26362F",
+    "gridMajor": "#32413B",
+    "gridAxis": "#3D4D46",
+    "cyan": "#5FCAB8",
+    "cyanBright": "#87D7CA",
+    "cyanDim": "#4A9E90",
+    "cyanDeep": "#325E52",
+    "amber": "#EAB866",
+    "amberBright": "#EFCA8C",
+    "amberDim": "#B79050",
+    "magenta": "#E690A0",
+    "violet": "#A29CE0",
+    "lime": "#86CE66",
+    "berry": "#B890CE",
+    "sky": "#74AEDC",
+    "teal": "#4FC8AE",
+    "blueberry": "#8092D8",
+    "ok": "#86CE66",
+    "warn": "#EABE66",
+    "alert": "#EE8878",
+    "idle": "#75837A",
+    "text": "#DEEAE0",
+    "textDim": "#9DAAA1",
+    "textFaint": "#738178",
+    "textInk": "#16221C"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

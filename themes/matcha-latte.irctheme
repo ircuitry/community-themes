@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Matcha Latte",
+  "description": "Stone-ground green tea whisked into steamed milk.",
+  "author": "ircuitry",
+  "category": "Cozy",
+  "tags": [
+    "green",
+    "tea",
+    "calm"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#EFF1E2",
+    "backdrop": "#E8EEE0",
+    "panel": "#F8FAEE",
+    "panelHi": "#FCFDF7",
+    "panelLo": "#E9EBE0",
+    "hairline": "#E3E6D9",
+    "edge": "#C4C8BA",
+    "gridMinor": "#DFE5D6",
+    "gridMajor": "#D5DCCD",
+    "gridAxis": "#CCD2C3",
+    "cyan": "#5CBFB2",
+    "cyanBright": "#85CFC5",
+    "cyanDim": "#48958B",
+    "cyanDeep": "#D6EDE1",
+    "amber": "#E6B868",
+    "amberBright": "#ECCA8E",
+    "amberDim": "#B39051",
+    "magenta": "#E093A0",
+    "violet": "#AEA0DA",
+    "lime": "#8DC256",
+    "berry": "#C496CE",
+    "sky": "#7CB2D0",
+    "teal": "#4FBEA0",
+    "blueberry": "#8090CC",
+    "ok": "#82BE50",
+    "warn": "#E6BC60",
+    "alert": "#E68678",
+    "idle": "#AAAFA0",
+    "text": "#4A5440",
+    "textDim": "#858C7B",
+    "textFaint": "#ABB1A1",
+    "textInk": "#F7FCFB"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

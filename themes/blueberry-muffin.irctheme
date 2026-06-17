@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Blueberry Muffin",
+  "description": "Warm crumb, golden butter, and bursts of blueberry.",
+  "author": "ircuitry",
+  "category": "Cozy",
+  "tags": [
+    "blue",
+    "purple",
+    "sweet"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#EEF0F8",
+    "backdrop": "#E7EDF6",
+    "panel": "#F8F9FE",
+    "panelHi": "#FCFCFF",
+    "panelLo": "#E9EAEF",
+    "hairline": "#E2E3EB",
+    "edge": "#C1C2CE",
+    "gridMinor": "#DDE3ED",
+    "gridMajor": "#D3D8E4",
+    "gridAxis": "#C9CEDB",
+    "cyan": "#5EB6D8",
+    "cyanBright": "#86C8E2",
+    "cyanDim": "#498EA8",
+    "cyanDeep": "#D6EAF6",
+    "amber": "#EEB85E",
+    "amberBright": "#F2CA86",
+    "amberDim": "#BA9049",
+    "magenta": "#E68CB2",
+    "violet": "#9A92E2",
+    "lime": "#90C66A",
+    "berry": "#B68ADC",
+    "sky": "#7298E2",
+    "teal": "#54BCC0",
+    "blueberry": "#6E7CDC",
+    "ok": "#84C25E",
+    "warn": "#EEBE5C",
+    "alert": "#EC8088",
+    "idle": "#A6A6B6",
+    "text": "#42415E",
+    "textDim": "#808094",
+    "textFaint": "#A8A8B8",
+    "textInk": "#F7FBFD"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

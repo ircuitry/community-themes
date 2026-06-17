@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Summer Meadow",
+  "description": "Sun-warmed grass and wildflowers humming with bees.",
+  "author": "ircuitry",
+  "category": "Seasonal",
+  "tags": [
+    "summer",
+    "green",
+    "warm"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#F3F2DC",
+    "backdrop": "#EBF0DB",
+    "panel": "#FBFAEC",
+    "panelHi": "#FDFDF6",
+    "panelLo": "#ECEBDE",
+    "hairline": "#E6E6D6",
+    "edge": "#C7C8B5",
+    "gridMinor": "#E2E7D1",
+    "gridMajor": "#D8DDC7",
+    "gridAxis": "#CFD4BD",
+    "cyan": "#58C0C0",
+    "cyanBright": "#82D0D0",
+    "cyanDim": "#459696",
+    "cyanDeep": "#D7EDE2",
+    "amber": "#F4BC54",
+    "amberBright": "#F7CD7F",
+    "amberDim": "#BE9342",
+    "magenta": "#EE8F94",
+    "violet": "#AE9FE0",
+    "lime": "#92C84E",
+    "berry": "#C98ED4",
+    "sky": "#76B2DE",
+    "teal": "#4FBFA8",
+    "blueberry": "#7C8CD2",
+    "ok": "#84C44E",
+    "warn": "#F2C04E",
+    "alert": "#EC7E6E",
+    "idle": "#ADAF9A",
+    "text": "#4E5436",
+    "textDim": "#898C74",
+    "textFaint": "#AFB19C",
+    "textInk": "#F7FCFC"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

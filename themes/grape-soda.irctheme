@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Grape Soda",
+  "description": "Fizzy purple bubbles with a sugary pop.",
+  "author": "ircuitry",
+  "category": "Vibrant",
+  "tags": [
+    "purple",
+    "fizzy",
+    "sweet"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#F2EDFA",
+    "backdrop": "#EBEBF8",
+    "panel": "#FBF7FF",
+    "panelHi": "#FDFBFF",
+    "panelLo": "#ECE8F0",
+    "hairline": "#E6E0EC",
+    "edge": "#C7BECF",
+    "gridMinor": "#E2E0EF",
+    "gridMajor": "#D8D6E6",
+    "gridAxis": "#CFCBDD",
+    "cyan": "#6CBED8",
+    "cyanBright": "#91CEE2",
+    "cyanDim": "#5494A8",
+    "cyanDeep": "#DCEAF6",
+    "amber": "#EEB060",
+    "amberBright": "#F2C488",
+    "amberDim": "#BA894B",
+    "magenta": "#E884BC",
+    "violet": "#9B7CE0",
+    "lime": "#9AC85E",
+    "berry": "#C078DC",
+    "sky": "#7C9CE2",
+    "teal": "#54C0B8",
+    "blueberry": "#7A78DC",
+    "ok": "#88C45A",
+    "warn": "#EEB85A",
+    "alert": "#EC7C9C",
+    "idle": "#ADA2B7",
+    "text": "#4E3A60",
+    "textDim": "#897A96",
+    "textFaint": "#AFA4B9",
+    "textInk": "#F8FCFD"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

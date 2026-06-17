@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Cinnamon Roll",
+  "description": "Spiced swirls and gooey glaze fresh from the oven.",
+  "author": "ircuitry",
+  "category": "Cozy",
+  "tags": [
+    "brown",
+    "warm",
+    "sweet"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#F4E7D6",
+    "backdrop": "#EDE4D4",
+    "panel": "#FBF1E2",
+    "panelHi": "#FDF9F2",
+    "panelLo": "#ECE3D4",
+    "hairline": "#E8DCCC",
+    "edge": "#CCBCAB",
+    "gridMinor": "#E4DACA",
+    "gridMajor": "#DCD0C0",
+    "gridAxis": "#D3C6B6",
+    "cyan": "#62B4AE",
+    "cyanBright": "#89C7C2",
+    "cyanDim": "#4C8C88",
+    "cyanDeep": "#D9E4D7",
+    "amber": "#E89A48",
+    "amberBright": "#EEB376",
+    "amberDim": "#B57838",
+    "magenta": "#E2887A",
+    "violet": "#BE96CA",
+    "lime": "#A8B650",
+    "berry": "#CE8AAE",
+    "sky": "#80A8CE",
+    "teal": "#58B498",
+    "blueberry": "#9088C2",
+    "ok": "#98BA4E",
+    "warn": "#EAA64C",
+    "alert": "#E4745C",
+    "idle": "#B4A190",
+    "text": "#5E3F2C",
+    "textDim": "#937C6A",
+    "textFaint": "#B6A392",
+    "textInk": "#F7FBFB"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

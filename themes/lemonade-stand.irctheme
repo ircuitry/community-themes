@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Lemonade Stand",
+  "description": "Cold lemonade, sunshine, and a paper straw.",
+  "author": "ircuitry",
+  "category": "Light",
+  "tags": [
+    "yellow",
+    "bright",
+    "fresh"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#FBF6DE",
+    "backdrop": "#F3F3DD",
+    "panel": "#FFFCEC",
+    "panelHi": "#FFFEF6",
+    "panelLo": "#F0EDDE",
+    "hairline": "#EBE8D5",
+    "edge": "#CEC9B4",
+    "gridMinor": "#EAE9D3",
+    "gridMajor": "#E1E0C8",
+    "gridAxis": "#D8D6BE",
+    "cyan": "#5CC2C8",
+    "cyanBright": "#85D1D6",
+    "cyanDim": "#48979C",
+    "cyanDeep": "#DBEFE4",
+    "amber": "#F2C24A",
+    "amberBright": "#F5D177",
+    "amberDim": "#BD973A",
+    "magenta": "#EE92A0",
+    "violet": "#B0A0E0",
+    "lime": "#A6CE52",
+    "berry": "#CC92D2",
+    "sky": "#78B2E0",
+    "teal": "#52C6B6",
+    "blueberry": "#828ED4",
+    "ok": "#9AC84E",
+    "warn": "#F2C84A",
+    "alert": "#EE8472",
+    "idle": "#B6B097",
+    "text": "#5C5230",
+    "textDim": "#938C70",
+    "textFaint": "#B7B199",
+    "textInk": "#F7FCFC"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

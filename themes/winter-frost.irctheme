@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Winter Frost",
+  "description": "Quiet snow, pale skies, and frost on the windowpane.",
+  "author": "ircuitry",
+  "category": "Seasonal",
+  "tags": [
+    "winter",
+    "blue",
+    "cool"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#EBF1F6",
+    "backdrop": "#E4EEF4",
+    "panel": "#F7FAFD",
+    "panelHi": "#FBFDFE",
+    "panelLo": "#E8EBEE",
+    "hairline": "#E1E5EA",
+    "edge": "#C0C6CD",
+    "gridMinor": "#DAE4EB",
+    "gridMajor": "#D0DBE2",
+    "gridAxis": "#C6D1D9",
+    "cyan": "#5EB4D2",
+    "cyanBright": "#86C7DD",
+    "cyanDim": "#498CA4",
+    "cyanDeep": "#D5EBF4",
+    "amber": "#E6B36A",
+    "amberBright": "#ECC68F",
+    "amberDim": "#B38C53",
+    "magenta": "#E891AC",
+    "violet": "#A6A4E0",
+    "lime": "#86C49C",
+    "berry": "#C29AD8",
+    "sky": "#74AEE2",
+    "teal": "#56C0C2",
+    "blueberry": "#7E92DA",
+    "ok": "#7BC2A4",
+    "warn": "#E6BC66",
+    "alert": "#E68490",
+    "idle": "#A4ACB5",
+    "text": "#3E4C5E",
+    "textDim": "#7D8794",
+    "textFaint": "#A6ADB7",
+    "textInk": "#F7FBFD"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 0.95,
+    "glass": true
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

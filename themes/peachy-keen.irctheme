@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Peachy Keen",
+  "description": "Ripe peaches and cream on a lazy afternoon.",
+  "author": "ircuitry",
+  "category": "Cozy",
+  "tags": [
+    "peach",
+    "orange",
+    "soft"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#FBEEE2",
+    "backdrop": "#F4ECE0",
+    "panel": "#FFF7EF",
+    "panelHi": "#FFFBF8",
+    "panelLo": "#F0E8E1",
+    "hairline": "#ECE2D9",
+    "edge": "#D0C2B9",
+    "gridMinor": "#EBE2D6",
+    "gridMajor": "#E2D8CC",
+    "gridAxis": "#DACEC2",
+    "cyan": "#6CC2C0",
+    "cyanBright": "#91D1D0",
+    "cyanDim": "#549796",
+    "cyanDeep": "#DFEBE5",
+    "amber": "#F4A659",
+    "amberBright": "#F7BC82",
+    "amberDim": "#BE8145",
+    "magenta": "#F09084",
+    "violet": "#C29AD2",
+    "lime": "#A8CA64",
+    "berry": "#D690B8",
+    "sky": "#80B4DC",
+    "teal": "#58C2AC",
+    "blueberry": "#8C8CD0",
+    "ok": "#92C45A",
+    "warn": "#F2B056",
+    "alert": "#EE7C66",
+    "idle": "#B8A89E",
+    "text": "#62473A",
+    "textDim": "#978378",
+    "textFaint": "#BAAA9F",
+    "textInk": "#F8FCFC"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

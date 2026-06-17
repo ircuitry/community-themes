@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Colorblind Friendly",
+  "description": "A deuteranopia-safe palette leaning on blue, orange, purple, and teal.",
+  "author": "ircuitry",
+  "category": "Accessibility",
+  "tags": [
+    "accessibility",
+    "colorblind",
+    "deuteranopia"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#F6F5F0",
+    "backdrop": "#EEEEE8",
+    "panel": "#FCFBF7",
+    "panelHi": "#FEFDFB",
+    "panelLo": "#EDECE8",
+    "hairline": "#E2E3E0",
+    "edge": "#BCBEBE",
+    "gridMinor": "#E2E3DE",
+    "gridMajor": "#D6D7D3",
+    "gridAxis": "#CACCC9",
+    "cyan": "#0E6FB8",
+    "cyanBright": "#4A93CA",
+    "cyanDim": "#0B5790",
+    "cyanDeep": "#C8DCE9",
+    "amber": "#E08214",
+    "amberBright": "#E8A14F",
+    "amberDim": "#AF6510",
+    "magenta": "#9A4FB0",
+    "violet": "#6A4FC0",
+    "lime": "#1F9E8C",
+    "berry": "#7048A8",
+    "sky": "#3C8FD6",
+    "teal": "#138A86",
+    "blueberry": "#2A4CC0",
+    "ok": "#1F9E8C",
+    "warn": "#E08214",
+    "alert": "#D4502A",
+    "idle": "#7A8088",
+    "text": "#26303A",
+    "textDim": "#6F757A",
+    "textFaint": "#9EA2A4",
+    "textInk": "#FCFBF7"
+  },
+  "knobs": {
+    "glow": 0.8,
+    "twinkle": 0.7,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

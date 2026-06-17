@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Twilight Plum",
+  "description": "Dusk settling violet over the rooftops.",
+  "author": "ircuitry",
+  "category": "Dark",
+  "tags": [
+    "dark",
+    "plum",
+    "violet"
+  ],
+  "dark": true,
+  "colors": {
+    "void": "#231A2C",
+    "backdrop": "#272335",
+    "panel": "#31263E",
+    "panelHi": "#463C51",
+    "panelLo": "#292034",
+    "hairline": "#473D54",
+    "edge": "#695E75",
+    "gridMinor": "#332E40",
+    "gridMajor": "#3F3A4C",
+    "gridAxis": "#4A4557",
+    "cyan": "#74CCDC",
+    "cyanBright": "#97D9E5",
+    "cyanDim": "#5A9FAC",
+    "cyanDeep": "#45586D",
+    "amber": "#EEB46C",
+    "amberBright": "#F2C791",
+    "amberDim": "#BA8C54",
+    "magenta": "#EE88B0",
+    "violet": "#A88EE6",
+    "lime": "#94CE74",
+    "berry": "#C284DC",
+    "sky": "#7CA6E6",
+    "teal": "#56C6BE",
+    "blueberry": "#8488E2",
+    "ok": "#90CE70",
+    "warn": "#EEBE68",
+    "alert": "#EE82A0",
+    "idle": "#857B90",
+    "text": "#ECE2F4",
+    "textDim": "#ACA2B6",
+    "textFaint": "#83798E",
+    "textInk": "#231A2C"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

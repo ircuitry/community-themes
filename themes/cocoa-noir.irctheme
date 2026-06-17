@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Cocoa Noir",
+  "description": "Dark chocolate and candlelight on a slow evening.",
+  "author": "ircuitry",
+  "category": "Dark",
+  "tags": [
+    "dark",
+    "brown",
+    "warm"
+  ],
+  "dark": true,
+  "colors": {
+    "void": "#241C18",
+    "backdrop": "#282520",
+    "panel": "#332823",
+    "panelHi": "#473E39",
+    "panelLo": "#2B221D",
+    "hairline": "#4A3F39",
+    "edge": "#6C615A",
+    "gridMinor": "#34312B",
+    "gridMajor": "#403C36",
+    "gridAxis": "#4C4841",
+    "cyan": "#6FC8BC",
+    "cyanBright": "#93D6CD",
+    "cyanDim": "#579C93",
+    "cyanDeep": "#455851",
+    "amber": "#F2B260",
+    "amberBright": "#F5C588",
+    "amberDim": "#BD8B4B",
+    "magenta": "#EE9080",
+    "violet": "#C09AD4",
+    "lime": "#AECA62",
+    "berry": "#CC90B6",
+    "sky": "#80AECE",
+    "teal": "#5EC2A4",
+    "blueberry": "#9492CE",
+    "ok": "#A6CE60",
+    "warn": "#F2BC60",
+    "alert": "#EE8068",
+    "idle": "#887D75",
+    "text": "#F0E6DA",
+    "textDim": "#B0A59C",
+    "textFaint": "#867C74",
+    "textInk": "#241C18"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

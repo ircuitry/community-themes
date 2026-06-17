@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Cafe au Lait",
+  "description": "Smooth coffee and warm milk in a favourite mug.",
+  "author": "ircuitry",
+  "category": "Cozy",
+  "tags": [
+    "coffee",
+    "cream",
+    "warm"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#F2E9DC",
+    "backdrop": "#EBE6DA",
+    "panel": "#FAF3E8",
+    "panelHi": "#FDFAF5",
+    "panelLo": "#EBE4DA",
+    "hairline": "#E6DED2",
+    "edge": "#C8BDB0",
+    "gridMinor": "#E2DCD0",
+    "gridMajor": "#D9D2C5",
+    "gridAxis": "#CFC8BB",
+    "cyan": "#5EB2AE",
+    "cyanBright": "#86C5C2",
+    "cyanDim": "#498B88",
+    "cyanDeep": "#D8E5DB",
+    "amber": "#DCA458",
+    "amberBright": "#E5BB82",
+    "amberDim": "#AC8045",
+    "magenta": "#DA8C80",
+    "violet": "#B89CCC",
+    "lime": "#A2B85C",
+    "berry": "#C68EB2",
+    "sky": "#7CAACC",
+    "teal": "#54B49C",
+    "blueberry": "#8A8CC6",
+    "ok": "#92BA56",
+    "warn": "#DEAC54",
+    "alert": "#DE7A66",
+    "idle": "#AEA295",
+    "text": "#52402F",
+    "textDim": "#8B7D6E",
+    "textFaint": "#B0A497",
+    "textInk": "#F7FBFB"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

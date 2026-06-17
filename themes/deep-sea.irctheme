@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Deep Sea",
+  "description": "Bioluminescent calm far beneath the cold currents.",
+  "author": "ircuitry",
+  "category": "Dark",
+  "tags": [
+    "dark",
+    "blue",
+    "ocean"
+  ],
+  "dark": true,
+  "colors": {
+    "void": "#152230",
+    "backdrop": "#192A38",
+    "panel": "#1E2F40",
+    "panelHi": "#344453",
+    "panelLo": "#192736",
+    "hairline": "#354556",
+    "edge": "#576776",
+    "gridMinor": "#253643",
+    "gridMajor": "#30414F",
+    "gridAxis": "#3C4D5A",
+    "cyan": "#5FCAD8",
+    "cyanBright": "#87D7E2",
+    "cyanDim": "#4A9EA8",
+    "cyanDeep": "#325E6E",
+    "amber": "#EEB868",
+    "amberBright": "#F2CA8E",
+    "amberDim": "#BA9051",
+    "magenta": "#EC86A6",
+    "violet": "#9E9EE6",
+    "lime": "#7FCE9C",
+    "berry": "#B68ED8",
+    "sky": "#6FAEE6",
+    "teal": "#4FC8C0",
+    "blueberry": "#7E92E2",
+    "ok": "#7FCE9C",
+    "warn": "#EEC06A",
+    "alert": "#F0867E",
+    "idle": "#738391",
+    "text": "#DCEAF4",
+    "textDim": "#9BAAB7",
+    "textFaint": "#72818F",
+    "textInk": "#152230"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "High Contrast Light",
+  "description": "Near-black text on white with vivid, clearly separated accents.",
+  "author": "ircuitry",
+  "category": "Accessibility",
+  "tags": [
+    "accessibility",
+    "contrast",
+    "light"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#FFFFFF",
+    "backdrop": "#F2F2F2",
+    "panel": "#FFFFFF",
+    "panelHi": "#FFFFFF",
+    "panelLo": "#F0F0F0",
+    "hairline": "#E2E2E2",
+    "edge": "#B6B6B6",
+    "gridMinor": "#E4E4E4",
+    "gridMajor": "#D6D6D6",
+    "gridAxis": "#C8C8C8",
+    "cyan": "#0070C0",
+    "cyanBright": "#4094D0",
+    "cyanDim": "#005796",
+    "cyanDeep": "#C7E0F1",
+    "amber": "#C06000",
+    "amberBright": "#D08840",
+    "amberDim": "#964B00",
+    "magenta": "#C81E78",
+    "violet": "#7028C8",
+    "lime": "#1E8C28",
+    "berry": "#A020A0",
+    "sky": "#1060B8",
+    "teal": "#0A8C82",
+    "blueberry": "#283CC0",
+    "ok": "#1E8C28",
+    "warn": "#B06000",
+    "alert": "#C81818",
+    "idle": "#5A5A5A",
+    "text": "#0A0A0A",
+    "textDim": "#5D5D5D",
+    "textFaint": "#939393",
+    "textInk": "#FFFFFF"
+  },
+  "knobs": {
+    "glow": 0.6,
+    "twinkle": 0.5,
+    "roundness": 0.8,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}

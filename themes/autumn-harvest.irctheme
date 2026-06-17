@@ -1,0 +1,58 @@
+{
+  "format": "ircuitry.theme.v1",
+  "name": "Autumn Harvest",
+  "description": "Crisp leaves, pumpkins, and a mug of warm cider.",
+  "author": "ircuitry",
+  "category": "Seasonal",
+  "tags": [
+    "autumn",
+    "orange",
+    "warm"
+  ],
+  "dark": false,
+  "colors": {
+    "void": "#F6EAD6",
+    "backdrop": "#EFE7D4",
+    "panel": "#FCF3E2",
+    "panelHi": "#FEFAF2",
+    "panelLo": "#EDE4D4",
+    "hairline": "#E9DECC",
+    "edge": "#CCBDAB",
+    "gridMinor": "#E6DDCA",
+    "gridMajor": "#DDD3C0",
+    "gridAxis": "#D5C9B6",
+    "cyan": "#62B6B0",
+    "cyanBright": "#89C8C4",
+    "cyanDim": "#4C8E89",
+    "cyanDeep": "#DAE6D7",
+    "amber": "#EE9B45",
+    "amberBright": "#F2B474",
+    "amberDim": "#BA7936",
+    "magenta": "#E88871",
+    "violet": "#BE96CC",
+    "lime": "#AFB84E",
+    "berry": "#CE8AB0",
+    "sky": "#7BAAD0",
+    "teal": "#5BB69A",
+    "blueberry": "#9088C4",
+    "ok": "#9CBC4E",
+    "warn": "#EFA948",
+    "alert": "#E67154",
+    "idle": "#B4A290",
+    "text": "#5C402C",
+    "textDim": "#927D6A",
+    "textFaint": "#B6A492",
+    "textInk": "#F7FBFB"
+  },
+  "knobs": {
+    "glow": 1.0,
+    "twinkle": 1.0,
+    "roundness": 1.0,
+    "opacity": 1.0,
+    "glass": false
+  },
+  "fonts": {
+    "ui": "default",
+    "display": "default"
+  }
+}
